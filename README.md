@@ -1,2 +1,1 @@
-# EchoStory — Remembering John
-Private review prototype. Serve with `python3 -m http.server 8080` from this directory. No dependencies. Do not publish until family approval and photo permissions are confirmed. Noindex is not access control. Keep repository private and preview behind authentication. No guestbook backend, audio recordings, QR code or public URL yet. Add approved MP3 files and accessible audio controls, moderated memory submissions, then generate QR from final verified HTTPS URL. Proposed seven-track album is listed on page. Sponsor: AeroVista LLC / EchoVerse Audio. No visitor fees.
+Add approved MP3 recordings here, then set the matching file in tracks.json, e.g. audio/01-one-more-round.mp3.
